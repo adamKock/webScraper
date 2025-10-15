@@ -1,0 +1,3579 @@
+{
+  "metadata": {
+    "timestamp": "2025-08-15T10:34:41.709Z",
+    "source": "ESPN API",
+    "season": 2025,
+    "count": 50,
+    "stat_categories": {
+      "general": [
+        "earnings",
+        "points",
+        "events",
+        "rounds",
+        "cuts_made",
+        "top_10",
+        "wins",
+        "scoring_avg",
+        "driving_distance",
+        "driving_accuracy",
+        "gir",
+        "putts_per_round",
+        "sand_saves",
+        "scrambling",
+        "birdies_per_round"
+      ]
+    }
+  },
+  "players": [
+    {
+      "id": "4426181",
+      "name": "Sam Stevens",
+      "shortName": "S. Stevens",
+      "age": 29,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4426181.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4426181/sam-stevens",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4426181/sam-stevens",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4426181/sam-stevens",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4426181/sam-stevens",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4426181/sam-stevens",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4426181/sam-stevens",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4426181/sam-stevens",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4426181/sam-stevens",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4426181/sam-stevens",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,097,286",
+      "points": "1207",
+      "events": "26",
+      "rounds": "92",
+      "cuts_made": "22",
+      "top_10": "3",
+      "wins": "0",
+      "scoring_avg": "70.0",
+      "driving_distance": "306.5",
+      "driving_accuracy": "60.0",
+      "gir": "66.2",
+      "putts_per_round": "1.776",
+      "sand_saves": "0",
+      "scrambling": "60.5",
+      "birdies_per_round": "3.652"
+    },
+    {
+      "id": "4589438",
+      "name": "Harry Hall",
+      "shortName": "H. Hall",
+      "age": 28,
+      "country": "England",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4589438.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4589438/harry-hall",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4589438/harry-hall",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4589438/harry-hall",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4589438/harry-hall",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4589438/harry-hall",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4589438/harry-hall",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4589438/harry-hall",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4589438/harry-hall",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4589438/harry-hall",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,077,101",
+      "points": "1075",
+      "events": "23",
+      "rounds": "86",
+      "cuts_made": "21",
+      "top_10": "4",
+      "wins": "0",
+      "scoring_avg": "68.9",
+      "driving_distance": "303.3",
+      "driving_accuracy": "58.1",
+      "gir": "65.4",
+      "putts_per_round": "1.677",
+      "sand_saves": "0",
+      "scrambling": "60.6",
+      "birdies_per_round": "4.547"
+    },
+    {
+      "id": "5076021",
+      "name": "Ryan Gerard",
+      "shortName": "R. Gerard",
+      "age": 26,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5076021.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/5076021/ryan-gerard",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/5076021/ryan-gerard",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/5076021/ryan-gerard",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/5076021/ryan-gerard",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/5076021/ryan-gerard",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/5076021/ryan-gerard",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/5076021/ryan-gerard",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/5076021/ryan-gerard",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/5076021/ryan-gerard",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,672,022",
+      "points": "1202",
+      "events": "25",
+      "rounds": "84",
+      "cuts_made": "21",
+      "top_10": "4",
+      "wins": "1",
+      "scoring_avg": "70.1",
+      "driving_distance": "302.1",
+      "driving_accuracy": "62.1",
+      "gir": "64.9",
+      "putts_per_round": "1.760",
+      "sand_saves": "0",
+      "scrambling": "60.6",
+      "birdies_per_round": "3.643"
+    },
+    {
+      "id": "8974",
+      "name": "Michael Kim",
+      "shortName": "M. Kim",
+      "age": 32,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/8974.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/8974/michael-kim",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/8974/michael-kim",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/8974/michael-kim",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/8974/michael-kim",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/8974/michael-kim",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/8974/michael-kim",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/8974/michael-kim",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/8974/michael-kim",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/8974/michael-kim",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,529,131",
+      "points": "1100",
+      "events": "25",
+      "rounds": "88",
+      "cuts_made": "20",
+      "top_10": "3",
+      "wins": "0",
+      "scoring_avg": "70.2",
+      "driving_distance": "301.3",
+      "driving_accuracy": "58.6",
+      "gir": "65.2",
+      "putts_per_round": "1.772",
+      "sand_saves": "0",
+      "scrambling": "71.3",
+      "birdies_per_round": "3.511"
+    },
+    {
+      "id": "9938",
+      "name": "Sam Burns",
+      "shortName": "S. Burns",
+      "age": 29,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9938.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9938/sam-burns",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9938/sam-burns",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9938/sam-burns",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9938/sam-burns",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9938/sam-burns",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9938/sam-burns",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9938/sam-burns",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9938/sam-burns",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9938/sam-burns",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,654,815",
+      "points": "1381",
+      "events": "22",
+      "rounds": "82",
+      "cuts_made": "20",
+      "top_10": "4",
+      "wins": "0",
+      "scoring_avg": "69.8",
+      "driving_distance": "307.1",
+      "driving_accuracy": "60.3",
+      "gir": "66.1",
+      "putts_per_round": "1.717",
+      "sand_saves": "0",
+      "scrambling": "63.2",
+      "birdies_per_round": "4.134"
+    },
+    {
+      "id": "10054",
+      "name": "Denny McCarthy",
+      "shortName": "D. McCarthy",
+      "age": 32,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10054.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/10054/denny-mccarthy",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/10054/denny-mccarthy",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/10054/denny-mccarthy",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/10054/denny-mccarthy",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/10054/denny-mccarthy",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/10054/denny-mccarthy",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/10054/denny-mccarthy",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/10054/denny-mccarthy",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/10054/denny-mccarthy",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,691,352",
+      "points": "1121",
+      "events": "21",
+      "rounds": "80",
+      "cuts_made": "20",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "70.2",
+      "driving_distance": "295.6",
+      "driving_accuracy": "60.3",
+      "gir": "65.6",
+      "putts_per_round": "1.751",
+      "sand_saves": "0",
+      "scrambling": "57.4",
+      "birdies_per_round": "3.688"
+    },
+    {
+      "id": "4404992",
+      "name": "Ben Griffin",
+      "shortName": "B. Griffin",
+      "age": 29,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4404992.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4404992/ben-griffin",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4404992/ben-griffin",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4404992/ben-griffin",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4404992/ben-griffin",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4404992/ben-griffin",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4404992/ben-griffin",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4404992/ben-griffin",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4404992/ben-griffin",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4404992/ben-griffin",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$8,834,352",
+      "points": "2555",
+      "events": "26",
+      "rounds": "88",
+      "cuts_made": "20",
+      "top_10": "9",
+      "wins": "2",
+      "scoring_avg": "69.5",
+      "driving_distance": "304.5",
+      "driving_accuracy": "59.3",
+      "gir": "68.7",
+      "putts_per_round": "1.749",
+      "sand_saves": "0",
+      "scrambling": "62.9",
+      "birdies_per_round": "3.886"
+    },
+    {
+      "id": "1225",
+      "name": "Brian Harman",
+      "shortName": "B. Harman",
+      "age": 38,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/1225.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/1225/brian-harman",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/1225/brian-harman",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/1225/brian-harman",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/1225/brian-harman",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/1225/brian-harman",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/1225/brian-harman",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/1225/brian-harman",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/1225/brian-harman",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/1225/brian-harman",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,704,910",
+      "points": "1559",
+      "events": "21",
+      "rounds": "79",
+      "cuts_made": "19",
+      "top_10": "4",
+      "wins": "1",
+      "scoring_avg": "70.5",
+      "driving_distance": "294.9",
+      "driving_accuracy": "62.8",
+      "gir": "65.0",
+      "putts_per_round": "1.760",
+      "sand_saves": "0",
+      "scrambling": "62.4",
+      "birdies_per_round": "3.646"
+    },
+    {
+      "id": "7081",
+      "name": "Si Woo Kim",
+      "shortName": "S. Kim",
+      "age": 30,
+      "country": "South Korea",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/7081.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/7081/si-woo-kim",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/7081/si-woo-kim",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/7081/si-woo-kim",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/7081/si-woo-kim",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/7081/si-woo-kim",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/7081/si-woo-kim",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/7081/si-woo-kim",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/7081/si-woo-kim",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/7081/si-woo-kim",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,535,844",
+      "points": "1102",
+      "events": "27",
+      "rounds": "87",
+      "cuts_made": "19",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "69.9",
+      "driving_distance": "296.8",
+      "driving_accuracy": "65.7",
+      "gir": "66.7",
+      "putts_per_round": "1.744",
+      "sand_saves": "0",
+      "scrambling": "65.2",
+      "birdies_per_round": "3.989"
+    },
+    {
+      "id": "9530",
+      "name": "Maverick McNealy",
+      "shortName": "M. McNealy",
+      "age": 29,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9530.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9530/maverick-mcnealy",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9530/maverick-mcnealy",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9530/maverick-mcnealy",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9530/maverick-mcnealy",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9530/maverick-mcnealy",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9530/maverick-mcnealy",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9530/maverick-mcnealy",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9530/maverick-mcnealy",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9530/maverick-mcnealy",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$6,452,075",
+      "points": "1787",
+      "events": "22",
+      "rounds": "80",
+      "cuts_made": "19",
+      "top_10": "6",
+      "wins": "0",
+      "scoring_avg": "70.1",
+      "driving_distance": "305.2",
+      "driving_accuracy": "59.1",
+      "gir": "67.6",
+      "putts_per_round": "1.760",
+      "sand_saves": "0",
+      "scrambling": "49.6",
+      "birdies_per_round": "3.863"
+    },
+    {
+      "id": "10505",
+      "name": "J.T. Poston",
+      "shortName": "J.T. Poston",
+      "age": 32,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10505.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/10505/jt-poston",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/10505/jt-poston",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/10505/jt-poston",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/10505/jt-poston",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/10505/jt-poston",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/10505/jt-poston",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/10505/jt-poston",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/10505/jt-poston",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/10505/jt-poston",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,884,583",
+      "points": "996",
+      "events": "23",
+      "rounds": "80",
+      "cuts_made": "19",
+      "top_10": "1",
+      "wins": "0",
+      "scoring_avg": "70.4",
+      "driving_distance": "295.2",
+      "driving_accuracy": "65.8",
+      "gir": "65.0",
+      "putts_per_round": "1.757",
+      "sand_saves": "0",
+      "scrambling": "59.4",
+      "birdies_per_round": "3.775"
+    },
+    {
+      "id": "11378",
+      "name": "Robert MacIntyre",
+      "shortName": "R. MacIntyre",
+      "age": 29,
+      "country": "Scotland",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11378.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/11378/robert-macintyre",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/11378/robert-macintyre",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/11378/robert-macintyre",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/11378/robert-macintyre",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/11378/robert-macintyre",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/11378/robert-macintyre",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/11378/robert-macintyre",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/11378/robert-macintyre",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/11378/robert-macintyre",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$5,824,691",
+      "points": "1550",
+      "events": "21",
+      "rounds": "76",
+      "cuts_made": "19",
+      "top_10": "5",
+      "wins": "0",
+      "scoring_avg": "69.8",
+      "driving_distance": "301.6",
+      "driving_accuracy": "61.4",
+      "gir": "68.5",
+      "putts_per_round": "1.775",
+      "sand_saves": "0",
+      "scrambling": "62.5",
+      "birdies_per_round": "3.974"
+    },
+    {
+      "id": "3702",
+      "name": "Rickie Fowler",
+      "shortName": "R. Fowler",
+      "age": 36,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/3702.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/3702/rickie-fowler",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/3702/rickie-fowler",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/3702/rickie-fowler",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/3702/rickie-fowler",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/3702/rickie-fowler",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/3702/rickie-fowler",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/3702/rickie-fowler",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/3702/rickie-fowler",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/3702/rickie-fowler",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,796,954",
+      "points": "1032",
+      "events": "20",
+      "rounds": "73",
+      "cuts_made": "18",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "69.9",
+      "driving_distance": "304.6",
+      "driving_accuracy": "63.4",
+      "gir": "65.6",
+      "putts_per_round": "1.747",
+      "sand_saves": "0",
+      "scrambling": "56.1",
+      "birdies_per_round": "3.959"
+    },
+    {
+      "id": "4513",
+      "name": "Keegan Bradley",
+      "shortName": "K. Bradley",
+      "age": 39,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4513.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4513/keegan-bradley",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4513/keegan-bradley",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4513/keegan-bradley",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4513/keegan-bradley",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4513/keegan-bradley",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4513/keegan-bradley",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4513/keegan-bradley",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4513/keegan-bradley",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4513/keegan-bradley",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$7,249,145",
+      "points": "1792",
+      "events": "19",
+      "rounds": "72",
+      "cuts_made": "18",
+      "top_10": "5",
+      "wins": "1",
+      "scoring_avg": "70.1",
+      "driving_distance": "305.8",
+      "driving_accuracy": "61.8",
+      "gir": "66.0",
+      "putts_per_round": "1.738",
+      "sand_saves": "0",
+      "scrambling": "59.4",
+      "birdies_per_round": "3.847"
+    },
+    {
+      "id": "4837",
+      "name": "Thomas Detry",
+      "shortName": "T. Detry",
+      "age": 32,
+      "country": "Belgium",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4837.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4837/thomas-detry",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4837/thomas-detry",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4837/thomas-detry",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4837/thomas-detry",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4837/thomas-detry",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4837/thomas-detry",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4837/thomas-detry",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4837/thomas-detry",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4837/thomas-detry",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,575,876",
+      "points": "1142",
+      "events": "23",
+      "rounds": "78",
+      "cuts_made": "18",
+      "top_10": "2",
+      "wins": "1",
+      "scoring_avg": "70.4",
+      "driving_distance": "306.3",
+      "driving_accuracy": "57.1",
+      "gir": "65.2",
+      "putts_per_round": "1.773",
+      "sand_saves": "0",
+      "scrambling": "62.0",
+      "birdies_per_round": "3.628"
+    },
+    {
+      "id": "5408",
+      "name": "Harris English",
+      "shortName": "H. English",
+      "age": 36,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5408.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/5408/harris-english",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/5408/harris-english",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/5408/harris-english",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/5408/harris-english",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/5408/harris-english",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/5408/harris-english",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/5408/harris-english",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/5408/harris-english",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/5408/harris-english",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$7,788,052",
+      "points": "2269",
+      "events": "19",
+      "rounds": "72",
+      "cuts_made": "18",
+      "top_10": "4",
+      "wins": "1",
+      "scoring_avg": "70.2",
+      "driving_distance": "302.6",
+      "driving_accuracy": "61.5",
+      "gir": "65.6",
+      "putts_per_round": "1.764",
+      "sand_saves": "0",
+      "scrambling": "58.2",
+      "birdies_per_round": "3.500"
+    },
+    {
+      "id": "5860",
+      "name": "Hideki Matsuyama",
+      "shortName": "H. Matsuyama",
+      "age": 33,
+      "country": "Japan",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5860.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/5860/hideki-matsuyama",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/5860/hideki-matsuyama",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/5860/hideki-matsuyama",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/5860/hideki-matsuyama",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/5860/hideki-matsuyama",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/5860/hideki-matsuyama",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/5860/hideki-matsuyama",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/5860/hideki-matsuyama",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/5860/hideki-matsuyama",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$6,031,144",
+      "points": "1497",
+      "events": "20",
+      "rounds": "74",
+      "cuts_made": "18",
+      "top_10": "1",
+      "wins": "1",
+      "scoring_avg": "69.8",
+      "driving_distance": "300.3",
+      "driving_accuracy": "57.4",
+      "gir": "66.7",
+      "putts_per_round": "1.752",
+      "sand_saves": "0",
+      "scrambling": "71.2",
+      "birdies_per_round": "4.054"
+    },
+    {
+      "id": "9126",
+      "name": "Corey Conners",
+      "shortName": "C. Conners",
+      "age": 33,
+      "country": "Canada",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9126.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9126/corey-conners",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9126/corey-conners",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9126/corey-conners",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9126/corey-conners",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9126/corey-conners",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9126/corey-conners",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9126/corey-conners",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9126/corey-conners",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9126/corey-conners",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$5,447,236",
+      "points": "1651",
+      "events": "19",
+      "rounds": "73",
+      "cuts_made": "18",
+      "top_10": "6",
+      "wins": "0",
+      "scoring_avg": "70.1",
+      "driving_distance": "297.8",
+      "driving_accuracy": "66.3",
+      "gir": "69.1",
+      "putts_per_round": "1.764",
+      "sand_saves": "0",
+      "scrambling": "56.5",
+      "birdies_per_round": "3.822"
+    },
+    {
+      "id": "9478",
+      "name": "Scottie Scheffler",
+      "shortName": "S. Scheffler",
+      "age": 29,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9478.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9478/scottie-scheffler",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9478/scottie-scheffler",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9478/scottie-scheffler",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9478/scottie-scheffler",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9478/scottie-scheffler",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9478/scottie-scheffler",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9478/scottie-scheffler",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9478/scottie-scheffler",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9478/scottie-scheffler",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$20,362,884",
+      "points": "5456",
+      "events": "17",
+      "rounds": "68",
+      "cuts_made": "18",
+      "top_10": "14",
+      "wins": "4",
+      "scoring_avg": "68.2",
+      "driving_distance": "306.3",
+      "driving_accuracy": "62.1",
+      "gir": "70.6",
+      "putts_per_round": "1.700",
+      "sand_saves": "0",
+      "scrambling": "61.0",
+      "birdies_per_round": "4.500"
+    },
+    {
+      "id": "9658",
+      "name": "Taylor Pendrith",
+      "shortName": "T. Pendrith",
+      "age": 34,
+      "country": "Canada",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9658.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9658/taylor-pendrith",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9658/taylor-pendrith",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9658/taylor-pendrith",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9658/taylor-pendrith",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9658/taylor-pendrith",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9658/taylor-pendrith",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9658/taylor-pendrith",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9658/taylor-pendrith",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9658/taylor-pendrith",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,606,452",
+      "points": "1150",
+      "events": "22",
+      "rounds": "78",
+      "cuts_made": "18",
+      "top_10": "4",
+      "wins": "0",
+      "scoring_avg": "70.0",
+      "driving_distance": "310.6",
+      "driving_accuracy": "59.0",
+      "gir": "69.2",
+      "putts_per_round": "1.783",
+      "sand_saves": "0",
+      "scrambling": "55.6",
+      "birdies_per_round": "3.885"
+    },
+    {
+      "id": "10166",
+      "name": "J.J. Spaun",
+      "shortName": "J.J. Spaun",
+      "age": 34,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10166.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/10166/jj-spaun",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/10166/jj-spaun",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/10166/jj-spaun",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/10166/jj-spaun",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/10166/jj-spaun",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/10166/jj-spaun",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/10166/jj-spaun",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/10166/jj-spaun",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/10166/jj-spaun",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$12,302,222",
+      "points": "3344",
+      "events": "21",
+      "rounds": "75",
+      "cuts_made": "18",
+      "top_10": "6",
+      "wins": "1",
+      "scoring_avg": "69.7",
+      "driving_distance": "305.8",
+      "driving_accuracy": "61.3",
+      "gir": "68.3",
+      "putts_per_round": "1.743",
+      "sand_saves": "0",
+      "scrambling": "58.7",
+      "birdies_per_round": "4.027"
+    },
+    {
+      "id": "11382",
+      "name": "Sungjae Im",
+      "shortName": "S. Im",
+      "age": 27,
+      "country": "South Korea",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11382.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/11382/sungjae-im",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/11382/sungjae-im",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/11382/sungjae-im",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/11382/sungjae-im",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/11382/sungjae-im",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/11382/sungjae-im",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/11382/sungjae-im",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/11382/sungjae-im",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/11382/sungjae-im",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,535,887",
+      "points": "1360",
+      "events": "25",
+      "rounds": "85",
+      "cuts_made": "18",
+      "top_10": "3",
+      "wins": "0",
+      "scoring_avg": "70.2",
+      "driving_distance": "296.8",
+      "driving_accuracy": "67.5",
+      "gir": "62.4",
+      "putts_per_round": "1.724",
+      "sand_saves": "0",
+      "scrambling": "60.1",
+      "birdies_per_round": "3.953"
+    },
+    {
+      "id": "3792",
+      "name": "Nick Taylor",
+      "shortName": "N. Taylor",
+      "age": 37,
+      "country": "Canada",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/3792.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/3792/nick-taylor",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/3792/nick-taylor",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/3792/nick-taylor",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/3792/nick-taylor",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/3792/nick-taylor",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/3792/nick-taylor",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/3792/nick-taylor",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/3792/nick-taylor",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/3792/nick-taylor",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,859,042",
+      "points": "1481",
+      "events": "21",
+      "rounds": "72",
+      "cuts_made": "17",
+      "top_10": "3",
+      "wins": "1",
+      "scoring_avg": "69.9",
+      "driving_distance": "294.2",
+      "driving_accuracy": "65.5",
+      "gir": "69.4",
+      "putts_per_round": "1.775",
+      "sand_saves": "0",
+      "scrambling": "55.0",
+      "birdies_per_round": "3.778"
+    },
+    {
+      "id": "4848",
+      "name": "Justin Thomas",
+      "shortName": "J. Thomas",
+      "age": 32,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4848.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4848/justin-thomas",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4848/justin-thomas",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4848/justin-thomas",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4848/justin-thomas",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4848/justin-thomas",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4848/justin-thomas",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4848/justin-thomas",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4848/justin-thomas",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4848/justin-thomas",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$9,642,162",
+      "points": "2395",
+      "events": "18",
+      "rounds": "68",
+      "cuts_made": "17",
+      "top_10": "7",
+      "wins": "1",
+      "scoring_avg": "69.6",
+      "driving_distance": "304.6",
+      "driving_accuracy": "53.9",
+      "gir": "65.8",
+      "putts_per_round": "1.680",
+      "sand_saves": "0",
+      "scrambling": "61.7",
+      "birdies_per_round": "4.471"
+    },
+    {
+      "id": "5539",
+      "name": "Tommy Fleetwood",
+      "shortName": "T. Fleetwood",
+      "age": 34,
+      "country": "England",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5539.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/5539/tommy-fleetwood",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/5539/tommy-fleetwood",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/5539/tommy-fleetwood",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/5539/tommy-fleetwood",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/5539/tommy-fleetwood",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/5539/tommy-fleetwood",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/5539/tommy-fleetwood",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/5539/tommy-fleetwood",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/5539/tommy-fleetwood",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$7,586,238",
+      "points": "2433",
+      "events": "17",
+      "rounds": "66",
+      "cuts_made": "17",
+      "top_10": "6",
+      "wins": "0",
+      "scoring_avg": "69.8",
+      "driving_distance": "298.8",
+      "driving_accuracy": "64.4",
+      "gir": "65.3",
+      "putts_per_round": "1.728",
+      "sand_saves": "0",
+      "scrambling": "60.4",
+      "birdies_per_round": "4.000"
+    },
+    {
+      "id": "5882",
+      "name": "Emiliano Grillo",
+      "shortName": "E. Grillo",
+      "age": 32,
+      "country": "Argentina",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5882.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/5882/emiliano-grillo",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/5882/emiliano-grillo",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/5882/emiliano-grillo",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/5882/emiliano-grillo",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/5882/emiliano-grillo",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/5882/emiliano-grillo",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/5882/emiliano-grillo",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/5882/emiliano-grillo",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/5882/emiliano-grillo",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$1,954,443",
+      "points": "668",
+      "events": "23",
+      "rounds": "78",
+      "cuts_made": "17",
+      "top_10": "1",
+      "wins": "0",
+      "scoring_avg": "69.9",
+      "driving_distance": "301.3",
+      "driving_accuracy": "67.4",
+      "gir": "67.1",
+      "putts_per_round": "1.742",
+      "sand_saves": "0",
+      "scrambling": "57.3",
+      "birdies_per_round": "3.846"
+    },
+    {
+      "id": "6011",
+      "name": "Beau Hossler",
+      "shortName": "B. Hossler",
+      "age": 30,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/6011.png",
+      "lastTournament": "Wyndham Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/6011/beau-hossler",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/6011/beau-hossler",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/6011/beau-hossler",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/6011/beau-hossler",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/6011/beau-hossler",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/6011/beau-hossler",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/6011/beau-hossler",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/6011/beau-hossler",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/6011/beau-hossler",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$1,376,862",
+      "points": "453",
+      "events": "22",
+      "rounds": "72",
+      "cuts_made": "17",
+      "top_10": "1",
+      "wins": "0",
+      "scoring_avg": "70.3",
+      "driving_distance": "307.2",
+      "driving_accuracy": "52.0",
+      "gir": "63.5",
+      "putts_per_round": "1.733",
+      "sand_saves": "0",
+      "scrambling": "61.3",
+      "birdies_per_round": "3.833"
+    },
+    {
+      "id": "9025",
+      "name": "Daniel Berger",
+      "shortName": "D. Berger",
+      "age": 32,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9025.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9025/daniel-berger",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9025/daniel-berger",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9025/daniel-berger",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9025/daniel-berger",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9025/daniel-berger",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9025/daniel-berger",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9025/daniel-berger",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9025/daniel-berger",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9025/daniel-berger",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,099,049",
+      "points": "1180",
+      "events": "20",
+      "rounds": "72",
+      "cuts_made": "17",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "70.4",
+      "driving_distance": "302.4",
+      "driving_accuracy": "66.9",
+      "gir": "67.7",
+      "putts_per_round": "1.781",
+      "sand_saves": "0",
+      "scrambling": "47.1",
+      "birdies_per_round": "3.722"
+    },
+    {
+      "id": "9037",
+      "name": "Matt Fitzpatrick",
+      "shortName": "M. Fitzpatrick",
+      "age": 30,
+      "country": "England",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9037.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9037/matt-fitzpatrick",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9037/matt-fitzpatrick",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9037/matt-fitzpatrick",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9037/matt-fitzpatrick",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9037/matt-fitzpatrick",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9037/matt-fitzpatrick",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9037/matt-fitzpatrick",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9037/matt-fitzpatrick",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9037/matt-fitzpatrick",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,499,413",
+      "points": "1104",
+      "events": "20",
+      "rounds": "70",
+      "cuts_made": "17",
+      "top_10": "5",
+      "wins": "0",
+      "scoring_avg": "70.1",
+      "driving_distance": "303.4",
+      "driving_accuracy": "61.2",
+      "gir": "66.8",
+      "putts_per_round": "1.755",
+      "sand_saves": "0",
+      "scrambling": "67.6",
+      "birdies_per_round": "3.800"
+    },
+    {
+      "id": "10522",
+      "name": "Eric Cole",
+      "shortName": "E. Cole",
+      "age": 37,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10522.png",
+      "lastTournament": "Wyndham Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/10522/eric-cole",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/10522/eric-cole",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/10522/eric-cole",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/10522/eric-cole",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/10522/eric-cole",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/10522/eric-cole",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/10522/eric-cole",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/10522/eric-cole",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/10522/eric-cole",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$1,919,782",
+      "points": "549",
+      "events": "26",
+      "rounds": "85",
+      "cuts_made": "17",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "70.6",
+      "driving_distance": "298.9",
+      "driving_accuracy": "57.6",
+      "gir": "62.5",
+      "putts_per_round": "1.735",
+      "sand_saves": "0",
+      "scrambling": "61.3",
+      "birdies_per_round": "3.824"
+    },
+    {
+      "id": "11101",
+      "name": "Max Greyserman",
+      "shortName": "M. Greyserman",
+      "age": 30,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11101.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/11101/max-greyserman",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/11101/max-greyserman",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/11101/max-greyserman",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/11101/max-greyserman",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/11101/max-greyserman",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/11101/max-greyserman",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/11101/max-greyserman",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/11101/max-greyserman",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/11101/max-greyserman",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,920,925",
+      "points": "855",
+      "events": "25",
+      "rounds": "83",
+      "cuts_made": "17",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "70.3",
+      "driving_distance": "309.0",
+      "driving_accuracy": "54.8",
+      "gir": "64.9",
+      "putts_per_round": "1.729",
+      "sand_saves": "0",
+      "scrambling": "59.7",
+      "birdies_per_round": "4.048"
+    },
+    {
+      "id": "11119",
+      "name": "Wyndham Clark",
+      "shortName": "W. Clark",
+      "age": 31,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11119.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/11119/wyndham-clark",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/11119/wyndham-clark",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/11119/wyndham-clark",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/11119/wyndham-clark",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/11119/wyndham-clark",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/11119/wyndham-clark",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/11119/wyndham-clark",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/11119/wyndham-clark",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/11119/wyndham-clark",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,864,392",
+      "points": "875",
+      "events": "22",
+      "rounds": "76",
+      "cuts_made": "17",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "70.1",
+      "driving_distance": "312.9",
+      "driving_accuracy": "55.1",
+      "gir": "65.7",
+      "putts_per_round": "1.727",
+      "sand_saves": "0",
+      "scrambling": "55.2",
+      "birdies_per_round": "4.211"
+    },
+    {
+      "id": "4419142",
+      "name": "Akshay Bhatia",
+      "shortName": "A. Bhatia",
+      "age": 23,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4419142.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4419142/akshay-bhatia",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4419142/akshay-bhatia",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4419142/akshay-bhatia",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4419142/akshay-bhatia",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4419142/akshay-bhatia",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4419142/akshay-bhatia",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4419142/akshay-bhatia",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4419142/akshay-bhatia",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4419142/akshay-bhatia",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,977,187",
+      "points": "1276",
+      "events": "22",
+      "rounds": "73",
+      "cuts_made": "17",
+      "top_10": "4",
+      "wins": "0",
+      "scoring_avg": "69.9",
+      "driving_distance": "297.6",
+      "driving_accuracy": "62.1",
+      "gir": "67.7",
+      "putts_per_round": "1.721",
+      "sand_saves": "0",
+      "scrambling": "59.8",
+      "birdies_per_round": "4.301"
+    },
+    {
+      "id": "5467",
+      "name": "Jordan Spieth",
+      "shortName": "J. Spieth",
+      "age": 32,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5467.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/5467/jordan-spieth",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/5467/jordan-spieth",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/5467/jordan-spieth",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/5467/jordan-spieth",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/5467/jordan-spieth",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/5467/jordan-spieth",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/5467/jordan-spieth",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/5467/jordan-spieth",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/5467/jordan-spieth",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,159,660",
+      "points": "927",
+      "events": "19",
+      "rounds": "68",
+      "cuts_made": "16",
+      "top_10": "4",
+      "wins": "0",
+      "scoring_avg": "70.1",
+      "driving_distance": "306.6",
+      "driving_accuracy": "58.1",
+      "gir": "64.6",
+      "putts_per_round": "1.722",
+      "sand_saves": "0",
+      "scrambling": "60.9",
+      "birdies_per_round": "3.897"
+    },
+    {
+      "id": "6086",
+      "name": "Tom Hoge",
+      "shortName": "T. Hoge",
+      "age": 36,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/6086.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/6086/tom-hoge",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/6086/tom-hoge",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/6086/tom-hoge",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/6086/tom-hoge",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/6086/tom-hoge",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/6086/tom-hoge",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/6086/tom-hoge",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/6086/tom-hoge",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/6086/tom-hoge",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,000,133",
+      "points": "1042",
+      "events": "23",
+      "rounds": "74",
+      "cuts_made": "16",
+      "top_10": "4",
+      "wins": "0",
+      "scoring_avg": "71.1",
+      "driving_distance": "294.4",
+      "driving_accuracy": "58.5",
+      "gir": "61.6",
+      "putts_per_round": "1.749",
+      "sand_saves": "0",
+      "scrambling": "67.6",
+      "birdies_per_round": "3.608"
+    },
+    {
+      "id": "6937",
+      "name": "Stephan Jaeger",
+      "shortName": "S. Jaeger",
+      "age": 36,
+      "country": "Germany",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/6937.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/6937/stephan-jaeger",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/6937/stephan-jaeger",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/6937/stephan-jaeger",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/6937/stephan-jaeger",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/6937/stephan-jaeger",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/6937/stephan-jaeger",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/6937/stephan-jaeger",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/6937/stephan-jaeger",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/6937/stephan-jaeger",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,531,801",
+      "points": "763",
+      "events": "23",
+      "rounds": "77",
+      "cuts_made": "16",
+      "top_10": "3",
+      "wins": "0",
+      "scoring_avg": "70.5",
+      "driving_distance": "305.9",
+      "driving_accuracy": "53.1",
+      "gir": "63.8",
+      "putts_per_round": "1.725",
+      "sand_saves": "0",
+      "scrambling": "60.7",
+      "birdies_per_round": "4.013"
+    },
+    {
+      "id": "8961",
+      "name": "Sepp Straka",
+      "shortName": "S. Straka",
+      "age": 32,
+      "country": "Austria",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/8961.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/8961/sepp-straka",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/8961/sepp-straka",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/8961/sepp-straka",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/8961/sepp-straka",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/8961/sepp-straka",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/8961/sepp-straka",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/8961/sepp-straka",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/8961/sepp-straka",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/8961/sepp-straka",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$10,295,894",
+      "points": "2783",
+      "events": "21",
+      "rounds": "72",
+      "cuts_made": "16",
+      "top_10": "6",
+      "wins": "2",
+      "scoring_avg": "69.3",
+      "driving_distance": "297.8",
+      "driving_accuracy": "66.1",
+      "gir": "70.4",
+      "putts_per_round": "1.722",
+      "sand_saves": "0",
+      "scrambling": "58.9",
+      "birdies_per_round": "4.375"
+    },
+    {
+      "id": "9143",
+      "name": "Mark Hubbard",
+      "shortName": "M. Hubbard",
+      "age": 36,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9143.png",
+      "lastTournament": "Wyndham Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9143/mark-hubbard",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9143/mark-hubbard",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9143/mark-hubbard",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9143/mark-hubbard",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9143/mark-hubbard",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9143/mark-hubbard",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9143/mark-hubbard",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9143/mark-hubbard",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9143/mark-hubbard",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$1,657,081",
+      "points": "558",
+      "events": "24",
+      "rounds": "74",
+      "cuts_made": "16",
+      "top_10": "3",
+      "wins": "0",
+      "scoring_avg": "70.0",
+      "driving_distance": "302.7",
+      "driving_accuracy": "62.6",
+      "gir": "66.6",
+      "putts_per_round": "1.752",
+      "sand_saves": "0",
+      "scrambling": "53.0",
+      "birdies_per_round": "4.041"
+    },
+    {
+      "id": "9243",
+      "name": "Christiaan Bezuidenhout",
+      "shortName": "C. Bezuidenhout",
+      "age": 31,
+      "country": "South Africa",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9243.png",
+      "lastTournament": "Wyndham Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9243/christiaan-bezuidenhout",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9243/christiaan-bezuidenhout",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9243/christiaan-bezuidenhout",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9243/christiaan-bezuidenhout",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9243/christiaan-bezuidenhout",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9243/christiaan-bezuidenhout",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9243/christiaan-bezuidenhout",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9243/christiaan-bezuidenhout",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9243/christiaan-bezuidenhout",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,018,690",
+      "points": "579",
+      "events": "23",
+      "rounds": "77",
+      "cuts_made": "16",
+      "top_10": "1",
+      "wins": "0",
+      "scoring_avg": "70.4",
+      "driving_distance": "289.2",
+      "driving_accuracy": "64.5",
+      "gir": "66.4",
+      "putts_per_round": "1.753",
+      "sand_saves": "0",
+      "scrambling": "54.6",
+      "birdies_per_round": "3.403"
+    },
+    {
+      "id": "9843",
+      "name": "Jake Knapp",
+      "shortName": "J. Knapp",
+      "age": 31,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9843.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/9843/jake-knapp",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/9843/jake-knapp",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/9843/jake-knapp",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/9843/jake-knapp",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/9843/jake-knapp",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/9843/jake-knapp",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/9843/jake-knapp",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/9843/jake-knapp",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/9843/jake-knapp",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,012,401",
+      "points": "889",
+      "events": "23",
+      "rounds": "77",
+      "cuts_made": "16",
+      "top_10": "4",
+      "wins": "0",
+      "scoring_avg": "69.5",
+      "driving_distance": "313.4",
+      "driving_accuracy": "55.6",
+      "gir": "67.6",
+      "putts_per_round": "1.721",
+      "sand_saves": "0",
+      "scrambling": "61.4",
+      "birdies_per_round": "4.416"
+    },
+    {
+      "id": "10906",
+      "name": "Aaron Rai",
+      "shortName": "A. Rai",
+      "age": 30,
+      "country": "England",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10906.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/10906/aaron-rai",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/10906/aaron-rai",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/10906/aaron-rai",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/10906/aaron-rai",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/10906/aaron-rai",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/10906/aaron-rai",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/10906/aaron-rai",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/10906/aaron-rai",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/10906/aaron-rai",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,274,601",
+      "points": "957",
+      "events": "21",
+      "rounds": "72",
+      "cuts_made": "16",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "70.0",
+      "driving_distance": "289.6",
+      "driving_accuracy": "73.9",
+      "gir": "70.5",
+      "putts_per_round": "1.784",
+      "sand_saves": "0",
+      "scrambling": "61.2",
+      "birdies_per_round": "3.847"
+    },
+    {
+      "id": "11332",
+      "name": "Andrew Novak",
+      "shortName": "A. Novak",
+      "age": 30,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11332.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/11332/andrew-novak",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/11332/andrew-novak",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/11332/andrew-novak",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/11332/andrew-novak",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/11332/andrew-novak",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/11332/andrew-novak",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/11332/andrew-novak",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/11332/andrew-novak",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/11332/andrew-novak",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$7,173,832",
+      "points": "1991",
+      "events": "24",
+      "rounds": "77",
+      "cuts_made": "16",
+      "top_10": "5",
+      "wins": "1",
+      "scoring_avg": "70.5",
+      "driving_distance": "300.8",
+      "driving_accuracy": "57.6",
+      "gir": "60.9",
+      "putts_per_round": "1.732",
+      "sand_saves": "0",
+      "scrambling": "64.3",
+      "birdies_per_round": "3.675"
+    },
+    {
+      "id": "11385",
+      "name": "Rico Hoey",
+      "shortName": "R. Hoey",
+      "age": 29,
+      "country": "Philippines",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11385.png",
+      "lastTournament": "Wyndham Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/11385/rico-hoey",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/11385/rico-hoey",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/11385/rico-hoey",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/11385/rico-hoey",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/11385/rico-hoey",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/11385/rico-hoey",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/11385/rico-hoey",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/11385/rico-hoey",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/11385/rico-hoey",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$1,117,200",
+      "points": "376",
+      "events": "24",
+      "rounds": "74",
+      "cuts_made": "16",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "69.7",
+      "driving_distance": "308.1",
+      "driving_accuracy": "67.8",
+      "gir": "72.1",
+      "putts_per_round": "1.804",
+      "sand_saves": "0",
+      "scrambling": "42.4",
+      "birdies_per_round": "4.027"
+    },
+    {
+      "id": "4408315",
+      "name": "Vince Whaley",
+      "shortName": "V. Whaley",
+      "age": 30,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4408315.png",
+      "lastTournament": "Wyndham Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4408315/vince-whaley",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4408315/vince-whaley",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4408315/vince-whaley",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4408315/vince-whaley",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4408315/vince-whaley",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4408315/vince-whaley",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4408315/vince-whaley",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4408315/vince-whaley",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4408315/vince-whaley",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$1,082,997",
+      "points": "404",
+      "events": "23",
+      "rounds": "72",
+      "cuts_made": "16",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "69.6",
+      "driving_distance": "310.5",
+      "driving_accuracy": "53.1",
+      "gir": "67.3",
+      "putts_per_round": "1.737",
+      "sand_saves": "0",
+      "scrambling": "60.9",
+      "birdies_per_round": "3.750"
+    },
+    {
+      "id": "4425906",
+      "name": "Cameron Young",
+      "shortName": "C. Young",
+      "age": 28,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4425906.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4425906/cameron-young",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4425906/cameron-young",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4425906/cameron-young",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4425906/cameron-young",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4425906/cameron-young",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4425906/cameron-young",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4425906/cameron-young",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4425906/cameron-young",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4425906/cameron-young",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$5,471,646",
+      "points": "1904",
+      "events": "22",
+      "rounds": "75",
+      "cuts_made": "16",
+      "top_10": "6",
+      "wins": "1",
+      "scoring_avg": "70.4",
+      "driving_distance": "312.9",
+      "driving_accuracy": "53.6",
+      "gir": "63.3",
+      "putts_per_round": "1.711",
+      "sand_saves": "0",
+      "scrambling": "60.2",
+      "birdies_per_round": "4.187"
+    },
+    {
+      "id": "4690755",
+      "name": "Chris Gotterup",
+      "shortName": "C. Gotterup",
+      "age": 26,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4690755.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/4690755/chris-gotterup",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/4690755/chris-gotterup",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/4690755/chris-gotterup",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/4690755/chris-gotterup",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/4690755/chris-gotterup",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/4690755/chris-gotterup",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/4690755/chris-gotterup",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/4690755/chris-gotterup",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/4690755/chris-gotterup",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,981,637",
+      "points": "1331",
+      "events": "25",
+      "rounds": "79",
+      "cuts_made": "16",
+      "top_10": "3",
+      "wins": "1",
+      "scoring_avg": "69.3",
+      "driving_distance": "316.4",
+      "driving_accuracy": "54.4",
+      "gir": "70.8",
+      "putts_per_round": "1.755",
+      "sand_saves": "0",
+      "scrambling": "64.4",
+      "birdies_per_round": "4.190"
+    },
+    {
+      "id": "5054388",
+      "name": "Jacob Bridgeman",
+      "shortName": "J. Bridgeman",
+      "age": 25,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5054388.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/5054388/jacob-bridgeman",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/5054388/jacob-bridgeman",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/5054388/jacob-bridgeman",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/5054388/jacob-bridgeman",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/5054388/jacob-bridgeman",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/5054388/jacob-bridgeman",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/5054388/jacob-bridgeman",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/5054388/jacob-bridgeman",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/5054388/jacob-bridgeman",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$3,780,673",
+      "points": "1299",
+      "events": "25",
+      "rounds": "78",
+      "cuts_made": "16",
+      "top_10": "5",
+      "wins": "0",
+      "scoring_avg": "69.9",
+      "driving_distance": "301.6",
+      "driving_accuracy": "58.4",
+      "gir": "64.4",
+      "putts_per_round": "1.743",
+      "sand_saves": "0",
+      "scrambling": "60.5",
+      "birdies_per_round": "4.026"
+    },
+    {
+      "id": "676",
+      "name": "Lucas Glover",
+      "shortName": "L. Glover",
+      "age": 45,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/676.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/676/lucas-glover",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/676/lucas-glover",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/676/lucas-glover",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/676/lucas-glover",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/676/lucas-glover",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/676/lucas-glover",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/676/lucas-glover",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/676/lucas-glover",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/676/lucas-glover",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$4,299,743",
+      "points": "1234",
+      "events": "21",
+      "rounds": "71",
+      "cuts_made": "15",
+      "top_10": "5",
+      "wins": "0",
+      "scoring_avg": "70.2",
+      "driving_distance": "292.6",
+      "driving_accuracy": "68.1",
+      "gir": "65.9",
+      "putts_per_round": "1.745",
+      "sand_saves": "0",
+      "scrambling": "58.2",
+      "birdies_per_round": "3.901"
+    },
+    {
+      "id": "1030",
+      "name": "Jhonattan Vegas",
+      "shortName": "J. Vegas",
+      "age": 40,
+      "country": "Venezuela",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/1030.png",
+      "lastTournament": "BMW Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/1030/jhonattan-vegas",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/1030/jhonattan-vegas",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/1030/jhonattan-vegas",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/1030/jhonattan-vegas",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/1030/jhonattan-vegas",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/1030/jhonattan-vegas",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/1030/jhonattan-vegas",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/1030/jhonattan-vegas",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/1030/jhonattan-vegas",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,715,198",
+      "points": "1003",
+      "events": "20",
+      "rounds": "67",
+      "cuts_made": "15",
+      "top_10": "2",
+      "wins": "0",
+      "scoring_avg": "70.6",
+      "driving_distance": "309.2",
+      "driving_accuracy": "54.7",
+      "gir": "67.6",
+      "putts_per_round": "1.782",
+      "sand_saves": "0",
+      "scrambling": "52.4",
+      "birdies_per_round": "3.791"
+    },
+    {
+      "id": "2230",
+      "name": "Tony Finau",
+      "shortName": "T. Finau",
+      "age": 35,
+      "country": "United States",
+      "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/2230.png",
+      "lastTournament": "FedEx St. Jude Championship",
+      "links": [
+        {
+          "type": "playercard",
+          "url": "https://www.espn.com/golf/player/_/id/2230/tony-finau",
+          "text": "Player Card"
+        },
+        {
+          "type": "stats",
+          "url": "https://www.espn.com/pga/player/stats/_/id/2230/tony-finau",
+          "text": "Stats"
+        },
+        {
+          "type": "splits",
+          "url": "https://www.espn.com/pga/player/splits/_/id/2230/tony-finau",
+          "text": "Splits"
+        },
+        {
+          "type": "gamelog",
+          "url": "https://www.espn.com/pga/player/gamelog/_/id/2230/tony-finau",
+          "text": "Game Log"
+        },
+        {
+          "type": "news",
+          "url": "https://www.espn.com/golf/player/news/_/id/2230/tony-finau",
+          "text": "News"
+        },
+        {
+          "type": "bio",
+          "url": "https://www.espn.com/golf/player/bio/_/id/2230/tony-finau",
+          "text": "Bio"
+        },
+        {
+          "type": "overview",
+          "url": "https://www.espn.com/golf/player/_/id/2230/tony-finau",
+          "text": "Overview"
+        },
+        {
+          "type": "results",
+          "url": "https://www.espn.com/golf/player/results/_/id/2230/tony-finau",
+          "text": "Results"
+        },
+        {
+          "type": "scorecards",
+          "url": "https://www.espn.com/golf/player/scorecards/_/id/2230/tony-finau",
+          "text": "Scorecards"
+        }
+      ],
+      "earnings": "$2,551,493",
+      "points": "706",
+      "events": "20",
+      "rounds": "71",
+      "cuts_made": "15",
+      "top_10": "1",
+      "wins": "0",
+      "scoring_avg": "71.0",
+      "driving_distance": "304.9",
+      "driving_accuracy": "56.9",
+      "gir": "64.9",
+      "putts_per_round": "1.781",
+      "sand_saves": "0",
+      "scrambling": "51.9",
+      "birdies_per_round": "3.648"
+    }
+  ]
+}
